@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://delightaluminumglasssteel.co.za/sitemap.xml
